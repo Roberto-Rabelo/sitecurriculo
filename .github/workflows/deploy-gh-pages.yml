@@ -47,9 +47,9 @@ jobs:
             ls -la dist/
             exit 1
           fi
-      
+       
       - name: Upload artifact (browser output)
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v3 # Mantido estável para empacotamento
         with:
           path: ${{ steps.find-output.outputs.path }}
 

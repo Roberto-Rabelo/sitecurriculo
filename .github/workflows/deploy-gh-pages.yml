@@ -13,7 +13,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true # Alterado para true para liberar filas travadas
 
 jobs:
   build:
@@ -31,7 +31,7 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # base-href usa o nome do repositório (ex: /sitecurriculo/) para o GitHub Pages
+      # base-href usa o nome do repositório para o GitHub Pages
       - name: Build for GitHub Pages
         run: npm run build -- --base-href /${{ github.event.repository.name }}/
 
@@ -49,7 +49,7 @@ jobs:
           fi
        
       - name: Upload artifact (browser output)
-        uses: actions/upload-pages-artifact@v3 # Mantido estável para empacotamento
+        uses: actions/upload-pages-artifact@v3.0.1 # Versão estável com patch de sincronização
         with:
           path: ${{ steps.find-output.outputs.path }}
 
@@ -66,3 +66,5 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        env:
+          ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: true # Força o container do deploy a ignorar a trava do Node

@@ -150,8 +150,8 @@ export class DataService {
       {
         institution: 'FIAP',
         course: 'Pós Graduação em Arquitetura de Sistemas .Net',
-        period: '2025.2',
-        status: 'Cursando'
+        period: '2026.2',
+        status: 'Formado'
       },
       {
         institution: 'Universidade Federal Fluminense - UFF',
@@ -170,8 +170,8 @@ export class DataService {
       {
         institution: 'FIAP',
         course: '.NET Systems Architecture Postgraduate',
-        period: '2025.2',
-        status: 'Ongoing'
+        period: '2026.2',
+        status: 'Graduated'
       },
       {
         institution: 'Fluminense Federal University - UFF',

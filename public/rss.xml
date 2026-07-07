@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Roberto Rabelo - Blog</title>
+    <link>https://roberto-rabelo.github.io/siterobertorabelo/blog</link>
+    <description>Artigos sobre tecnologia, carreira e desenvolvimento de software.</description>
+    <language>pt-BR</language>
+    <item>
+      <title><![CDATA[Introdução à IA Generativa]]></title>
+      <link>https://roberto-rabelo.github.io/siterobertorabelo/blog/introducao-ia-generativa</link>
+      <guid>https://roberto-rabelo.github.io/siterobertorabelo/blog/introducao-ia-generativa</guid>
+      <pubDate>Tue, 07 Jul 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[Um panorama inicial sobre IA generativa, casos de uso e como começar a explorar essa área na prática.]]></description>
+    </item>
+    <item>
+      <title><![CDATA[Building a Static Blog with Angular on GitHub Pages]]></title>
+      <link>https://roberto-rabelo.github.io/siterobertorabelo/blog/angular-static-blog-github-pages</link>
+      <guid>https://roberto-rabelo.github.io/siterobertorabelo/blog/angular-static-blog-github-pages</guid>
+      <pubDate>Sun, 05 Jul 2026 00:00:00 GMT</pubDate>
+      <description><![CDATA[How to add a markdown-driven blog section to an Angular portfolio while keeping free GitHub Pages hosting.]]></description>
+    </item>
+  </channel>
+</rss>

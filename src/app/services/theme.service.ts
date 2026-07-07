@@ -1,4 +1,5 @@
-import { Injectable } from '@angular/core';
+import { Injectable, PLATFORM_ID, inject } from '@angular/core';
+import { isPlatformBrowser } from '@angular/common';
 import { BehaviorSubject, Observable } from 'rxjs';
 
 export type Theme = 'dark' | 'light' | 'purple';
@@ -9,9 +10,13 @@ export type Theme = 'dark' | 'light' | 'purple';
 export class ThemeService {
   private currentTheme$ = new BehaviorSubject<Theme>('dark');
   private readonly THEME_KEY = 'portfolio-theme';
+  private platformId = inject(PLATFORM_ID);
 
   constructor() {
-    // Carrega o tema salvo ou usa dark como padrão
+    if (!isPlatformBrowser(this.platformId)) {
+      return;
+    }
+
     const savedTheme = localStorage.getItem(this.THEME_KEY) as Theme;
     if (savedTheme && ['dark', 'light', 'purple'].includes(savedTheme)) {
       this.setTheme(savedTheme, false);
@@ -31,12 +36,16 @@ export class ThemeService {
   setTheme(theme: Theme, save: boolean = true): void {
     this.currentTheme$.next(theme);
     this.applyTheme(theme);
-    if (save) {
+    if (save && isPlatformBrowser(this.platformId)) {
       localStorage.setItem(this.THEME_KEY, theme);
     }
   }
 
   private applyTheme(theme: Theme): void {
+    if (!isPlatformBrowser(this.platformId)) {
+      return;
+    }
+
     const root = document.documentElement;
     root.classList.remove('theme-dark', 'theme-light', 'theme-purple');
     root.classList.add(`theme-${theme}`);

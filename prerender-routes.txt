@@ -1,0 +1,4 @@
+/
+/blog
+/blog/introducao-ia-generativa
+/blog/angular-static-blog-github-pages

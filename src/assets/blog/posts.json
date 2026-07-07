@@ -1,0 +1,40 @@
+{
+  "generatedAt": "2026-07-07T17:16:46.968Z",
+  "siteUrl": "https://roberto-rabelo.github.io/siterobertorabelo",
+  "posts": [
+    {
+      "slug": "introducao-ia-generativa",
+      "title": "Introdução à IA Generativa",
+      "date": "2026-07-07",
+      "lang": "pt",
+      "tags": [
+        "ia",
+        "carreira",
+        "tecnologia"
+      ],
+      "cover": "https://images.unsplash.com/photo-1677442136019-21780ecad995?w=1200&h=630&fit=crop",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "video": "https://www.youtube.com/watch?v=dQw4w9WgXcQ",
+      "excerpt": "Um panorama inicial sobre IA generativa, casos de uso e como começar a explorar essa área na prática.",
+      "published": true,
+      "readingTimeMinutes": 1,
+      "contentHtml": "<p>A IA generativa deixou de ser tendência de nicho e passou a fazer parte do dia a dia de equipes de produto, engenharia e negócios.</p>\n<h2>Por que isso importa</h2>\n<p>Modelos de linguagem e ferramentas de geração de código aceleram prototipação, documentação e análise de dados. O ganho real aparece quando combinamos <strong>critério humano</strong> com <strong>automação assistida</strong>.</p>\n<h2>Por onde começar</h2>\n<ol>\n<li>Defina um problema concreto (ex.: resumir PRs, gerar testes, revisar textos).</li>\n<li>Experimente com prompts estruturados e exemplos reais do seu contexto.</li>\n<li>Meça qualidade, não só velocidade.</li>\n</ol>\n<h2>Conclusão</h2>\n<p>A tecnologia evolui rápido, mas fundamentos sólidos de engenharia continuam sendo o diferencial. Use a IA como copiloto, não como substituto de pensamento crítico.</p>\n"
+    },
+    {
+      "slug": "angular-static-blog-github-pages",
+      "title": "Building a Static Blog with Angular on GitHub Pages",
+      "date": "2026-07-05",
+      "lang": "en",
+      "tags": [
+        "angular",
+        "github-pages",
+        "blog"
+      ],
+      "cover": "https://images.unsplash.com/photo-1461749280684-dccba630e2f6?w=1200&h=630&fit=crop",
+      "excerpt": "How to add a markdown-driven blog section to an Angular portfolio while keeping free GitHub Pages hosting.",
+      "published": true,
+      "readingTimeMinutes": 1,
+      "contentHtml": "<p>Static sites are a great fit for personal portfolios and technical blogs when you want low cost, version control, and predictable deployments.</p>\n<h2>Architecture overview</h2>\n<ul>\n<li>Write articles in Markdown with YAML frontmatter</li>\n<li>Generate <code>posts.json</code>, <code>rss.xml</code>, and <code>sitemap.xml</code> at build time</li>\n<li>Serve the Angular app from GitHub Pages</li>\n</ul>\n<h2>Interactions without a traditional backend</h2>\n<p>Comments can use <strong>Giscus</strong> (GitHub Discussions). Likes and public view counters can use <strong>Supabase</strong> free tier with RPC functions and row-level security.</p>\n<h2>Media strategy</h2>\n<p>Prefer external URLs for audio and video instead of committing large binary files to the repository. YouTube/Vimeo embeds and CDN-hosted MP3 files work well.</p>\n<h2>Takeaway</h2>\n<p>You can ship a full-featured blog on GitHub Pages by combining static generation with a few lightweight external services.</p>\n"
+    }
+  ]
+}

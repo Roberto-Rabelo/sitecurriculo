@@ -31,7 +31,19 @@ jobs:
       - name: Install dependencies
         run: npm ci
 
-      # base-href usa o nome do repositório (ex: /sitecurriculo/) para o GitHub Pages
+      - name: Sync Notion to Markdown
+        env:
+          NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+          NOTION_DATABASE_ID: ${{ secrets.NOTION_DATABASE_ID }}
+        run: npm run sync:notion
+
+      - name: Build blog assets
+        env:
+          SITE_URL: https://roberto-rabelo.github.io/${{ github.event.repository.name }}
+          BASE_HREF: /${{ github.event.repository.name }}/
+        run: npm run build:blog
+
+      # base-href usa o nome do repositório (ex: /siterobertorabelo/) para o GitHub Pages
       - name: Build for GitHub Pages
         run: npm run build -- --base-href /${{ github.event.repository.name }}/
 

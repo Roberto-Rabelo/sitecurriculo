@@ -1,0 +1,62 @@
+<section class="blog-post-section" *ngIf="post as currentPost; else notFoundTemplate">
+  <div class="container article-container">
+    <a routerLink="/blog" class="back-link">{{ translationService.translate('blog.backToBlog') }}</a>
+
+    <article>
+      <header class="article-header">
+        <div class="article-meta">
+          <time [dateTime]="currentPost.date">{{ formatDate(currentPost.date) }}</time>
+          <span>{{ currentPost.readingTimeMinutes }} {{ translationService.translate('blog.minRead') }}</span>
+        </div>
+        <h1 class="article-title">{{ currentPost.title }}</h1>
+        <p class="article-excerpt">{{ currentPost.excerpt }}</p>
+        <div class="article-tags" *ngIf="currentPost.tags.length">
+          <span class="tag" *ngFor="let tag of currentPost.tags">{{ tag }}</span>
+        </div>
+        <div class="article-stats">
+          <span>{{ stats.views }} {{ translationService.translate('blog.views') }}</span>
+          <button
+            class="like-btn"
+            [class.liked]="stats.likedByVisitor"
+            [disabled]="likeLoading"
+            (click)="toggleLike()">
+            {{ stats.likedByVisitor ? '♥' : '♡' }}
+            {{ stats.likes }} {{ translationService.translate('blog.likes') }}
+          </button>
+        </div>
+      </header>
+
+      <div class="article-cover" *ngIf="currentPost.cover">
+        <img [src]="currentPost.cover" [alt]="currentPost.title" />
+      </div>
+
+      <div class="article-video" *ngIf="videoUrl">
+        <iframe
+          [src]="videoUrl"
+          title="Video do artigo"
+          frameborder="0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="article-audio" *ngIf="currentPost.audio">
+        <p class="media-label">{{ translationService.translate('blog.listenAudio') }}</p>
+        <audio controls [src]="currentPost.audio" preload="metadata"></audio>
+      </div>
+
+      <div class="article-content" [innerHTML]="contentHtml"></div>
+    </article>
+
+    <app-giscus [term]="currentPost.slug"></app-giscus>
+  </div>
+</section>
+
+<ng-template #notFoundTemplate>
+  <section class="blog-post-section" *ngIf="notFound">
+    <div class="container article-container">
+      <h1>{{ translationService.translate('blog.notFound') }}</h1>
+      <a routerLink="/blog" class="back-link">{{ translationService.translate('blog.backToBlog') }}</a>
+    </div>
+  </section>
+</ng-template>

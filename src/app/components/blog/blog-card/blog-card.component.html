@@ -1,0 +1,25 @@
+<article class="blog-card">
+  <a [routerLink]="['/blog', post.slug]" class="blog-card-link">
+    <div class="blog-card-cover" *ngIf="post.cover">
+      <img [src]="post.cover" [alt]="post.title" loading="lazy" />
+    </div>
+    <div class="blog-card-body">
+      <div class="blog-card-meta">
+        <time [dateTime]="post.date">{{ formatDate(post.date) }}</time>
+        <span class="reading-time">
+          {{ post.readingTimeMinutes }}
+          {{ translationService.translate('blog.minRead') }}
+        </span>
+      </div>
+      <h3 class="blog-card-title">{{ post.title }}</h3>
+      <p class="blog-card-excerpt">{{ post.excerpt }}</p>
+      <div class="blog-card-tags" *ngIf="post.tags.length">
+        <span class="tag" *ngFor="let tag of post.tags">{{ tag }}</span>
+      </div>
+      <div class="blog-card-media" *ngIf="post.audio || post.video">
+        <span *ngIf="post.audio" class="media-badge">{{ translationService.translate('blog.hasAudio') }}</span>
+        <span *ngIf="post.video" class="media-badge">{{ translationService.translate('blog.hasVideo') }}</span>
+      </div>
+    </div>
+  </a>
+</article>

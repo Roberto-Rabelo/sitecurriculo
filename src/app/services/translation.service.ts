@@ -18,7 +18,8 @@ export class TranslationService {
         projects: 'Projetos',
         skills: 'Habilidades',
         extracurricular: 'Extracurriculares',
-        contact: 'Contato'
+        contact: 'Contato',
+        blog: 'Blog'
       },
       profile: {
         title: 'Desenvolvedor Full Stack',
@@ -36,7 +37,23 @@ export class TranslationService {
         projects: 'Projetos Trabalhados',
         skills: 'Habilidades Estudadas',
         extracurricular: 'Atividades Extracurriculares',
-        contact: 'Entre em Contato'
+        contact: 'Entre em Contato',
+        blog: 'Blog'
+      },
+      blog: {
+        subtitle: 'Artigos sobre tecnologia, carreira e desenvolvimento de software.',
+        backToPortfolio: '← Voltar ao portfólio',
+        backToBlog: '← Voltar ao blog',
+        minRead: 'min de leitura',
+        hasAudio: 'Áudio',
+        hasVideo: 'Vídeo',
+        rssFeed: 'Assinar RSS',
+        allTags: 'Todos',
+        noPosts: 'Nenhum artigo publicado neste idioma.',
+        views: 'visualizações',
+        likes: 'curtidas',
+        listenAudio: 'Ouça a versão em áudio',
+        notFound: 'Artigo não encontrado'
       }
     },
     en: {
@@ -47,7 +64,8 @@ export class TranslationService {
         projects: 'Projects',
         skills: 'Skills',
         extracurricular: 'Extracurricular',
-        contact: 'Contact'
+        contact: 'Contact',
+        blog: 'Blog'
       },
       profile: {
         title: 'Full Stack Developer',
@@ -65,7 +83,23 @@ export class TranslationService {
         projects: 'Projects',
         skills: 'Skills',
         extracurricular: 'Extracurricular Activities',
-        contact: 'Get in Touch'
+        contact: 'Get in Touch',
+        blog: 'Blog'
+      },
+      blog: {
+        subtitle: 'Articles about technology, career, and software development.',
+        backToPortfolio: '← Back to portfolio',
+        backToBlog: '← Back to blog',
+        minRead: 'min read',
+        hasAudio: 'Audio',
+        hasVideo: 'Video',
+        rssFeed: 'RSS feed',
+        allTags: 'All',
+        noPosts: 'No articles published in this language.',
+        views: 'views',
+        likes: 'likes',
+        listenAudio: 'Listen to the audio version',
+        notFound: 'Article not found'
       }
     }
   };

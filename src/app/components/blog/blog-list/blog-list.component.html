@@ -1,0 +1,36 @@
+<section class="blog-list-section">
+  <div class="container">
+    <div class="blog-header">
+      <a routerLink="/" class="back-link">{{ translationService.translate('blog.backToPortfolio') }}</a>
+      <h1 class="section-title">{{ translationService.translate('sections.blog') }}</h1>
+      <p class="blog-subtitle">{{ translationService.translate('blog.subtitle') }}</p>
+      <a class="rss-link" href="rss.xml" target="_blank" rel="noopener">
+        {{ translationService.translate('blog.rssFeed') }}
+      </a>
+    </div>
+
+    <div class="tag-filter" *ngIf="tags.length">
+      <button
+        class="tag-btn"
+        [class.active]="!selectedTag"
+        (click)="selectTag('')">
+        {{ translationService.translate('blog.allTags') }}
+      </button>
+      <button
+        class="tag-btn"
+        *ngFor="let tag of tags"
+        [class.active]="selectedTag === tag"
+        (click)="selectTag(tag)">
+        {{ tag }}
+      </button>
+    </div>
+
+    <div class="blog-grid" *ngIf="filteredPosts.length; else emptyState">
+      <app-blog-card *ngFor="let post of filteredPosts" [post]="post"></app-blog-card>
+    </div>
+
+    <ng-template #emptyState>
+      <p class="empty-state">{{ translationService.translate('blog.noPosts') }}</p>
+    </ng-template>
+  </div>
+</section>

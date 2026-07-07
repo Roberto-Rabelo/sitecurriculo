@@ -4,8 +4,11 @@
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
+    "build:blog": "node scripts/build-blog.mjs",
+    "sync:notion": "node scripts/sync-notion.mjs",
+    "prebuild": "npm run build:blog",
     "build": "ng build",
-    "build:gh-pages": "ng build --base-href /portfolio/",
+    "build:gh-pages": "npm run build:blog && ng build --base-href /portfolio/",
     "watch": "ng build --watch --configuration development",
     "test": "ng test"
   },
@@ -18,7 +21,13 @@
     "@angular/forms": "^17.3.0",
     "@angular/platform-browser": "^17.3.0",
     "@angular/platform-browser-dynamic": "^17.3.0",
+    "@angular/platform-server": "^17.3.12",
     "@angular/router": "^17.3.0",
+    "@angular/ssr": "^17.3.12",
+    "@notionhq/client": "^5.22.0",
+    "gray-matter": "^4.0.3",
+    "marked": "^15.0.12",
+    "notion-to-md": "^3.1.9",
     "rxjs": "~7.8.0",
     "tslib": "^2.3.0",
     "zone.js": "~0.14.3"

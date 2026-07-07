@@ -6,6 +6,10 @@ on:
     branches: [main]
   workflow_dispatch:  # permite rodar manualmente em Actions
 
+# Define globalmente para o runner aceitar a execução da action oficial do Pages
+env:
+  ACTIONS_ALLOW_USE_UNSECURE_NODE_VERSION: "true"
+
 permissions:
   contents: read
   pages: write
@@ -13,7 +17,7 @@ permissions:
 
 concurrency:
   group: pages
-  cancel-in-progress: false
+  cancel-in-progress: true
 
 jobs:
   build:
@@ -25,7 +29,7 @@ jobs:
       - name: Setup Node
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
 
       - name: Install dependencies
@@ -59,7 +63,7 @@ jobs:
             ls -la dist/
             exit 1
           fi
-      
+       
       - name: Upload artifact (browser output)
         uses: actions/upload-pages-artifact@v3
         with:

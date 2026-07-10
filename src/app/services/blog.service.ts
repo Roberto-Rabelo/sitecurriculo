@@ -32,6 +32,12 @@ export class BlogService {
     );
   }
 
+  getLatestPosts(limit: number, lang?: Language): Observable<BlogPost[]> {
+    return this.getPublishedPosts(lang).pipe(
+      map(posts => posts.slice(0, limit))
+    );
+  }
+
   getPostBySlug(slug: string): Observable<BlogPost | undefined> {
     return this.loadPostsData().pipe(
       map(data => data.posts.find(post => post.slug === slug && post.published))

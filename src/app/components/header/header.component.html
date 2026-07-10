@@ -8,12 +8,21 @@
 
     <ul class="nav-menu" [class.active]="isMenuOpen">
       <ng-container *ngIf="!isBlogRoute">
-        <li><a href="#about" (click)="scrollToSection('about'); $event.preventDefault()">{{ translationService.translate('nav.about') }}</a></li>
-        <li><a href="#experience" (click)="scrollToSection('experience'); $event.preventDefault()">{{ translationService.translate('nav.experience') }}</a></li>
-        <li><a href="#education" (click)="scrollToSection('education'); $event.preventDefault()">{{ translationService.translate('nav.education') }}</a></li>
+        <li class="about-menu" [class.open]="isAboutMenuOpen">
+          <button class="about-toggle" (click)="toggleAboutMenu()" [attr.aria-expanded]="isAboutMenuOpen">
+            {{ translationService.translate('nav.about') }}
+            <svg class="chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <ul class="about-submenu theme-menu" [class.active]="isAboutMenuOpen">
+            <li><a href="#experience" (click)="scrollToSection('experience'); $event.preventDefault()">{{ translationService.translate('nav.experience') }}</a></li>
+            <li><a href="#education" (click)="scrollToSection('education'); $event.preventDefault()">{{ translationService.translate('nav.education') }}</a></li>
+            <li><a href="#skills" (click)="scrollToSection('skills'); $event.preventDefault()">{{ translationService.translate('nav.skills') }}</a></li>
+            <li><a href="#extracurricular" (click)="scrollToSection('extracurricular'); $event.preventDefault()">{{ translationService.translate('nav.extracurricular') }}</a></li>
+          </ul>
+        </li>
         <li><a href="#projects" (click)="scrollToSection('projects'); $event.preventDefault()">{{ translationService.translate('nav.projects') }}</a></li>
-        <li><a href="#skills" (click)="scrollToSection('skills'); $event.preventDefault()">{{ translationService.translate('nav.skills') }}</a></li>
-        <li><a href="#extracurricular" (click)="scrollToSection('extracurricular'); $event.preventDefault()">{{ translationService.translate('nav.extracurricular') }}</a></li>
         <li><a href="#contact" (click)="scrollToSection('contact'); $event.preventDefault()">{{ translationService.translate('nav.contact') }}</a></li>
       </ng-container>
       <li>

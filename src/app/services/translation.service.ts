@@ -26,7 +26,8 @@ export class TranslationService {
         bio: 'Um desenvolvedor apaixonado por tecnologia e desde cedo motivado em criar e desenvolver soluções. Buscando sempre aprimorar meu conhecimento na área Full Stack por meio de cursos e projetos pessoais. Procurando me aprofundar nesse universo visando sempre entregar a melhor experiência para o usuário.',
         location: 'Rio de Janeiro/RJ',
         maritalStatus: 'Solteiro',
-        age: '27 anos',
+        age: 27,
+        ageLabel: 'anos',
         contact: 'Contato',
         downloadCV: 'Baixar Currículo'
       },
@@ -38,10 +39,12 @@ export class TranslationService {
         skills: 'Habilidades Estudadas',
         extracurricular: 'Atividades Extracurriculares',
         contact: 'Entre em Contato',
-        blog: 'Blog'
+        blog: 'Blog',
+        latestPosts: 'Últimas publicações'
       },
       blog: {
         subtitle: 'Artigos sobre tecnologia, carreira e desenvolvimento de software.',
+        viewAll: 'Ver todos os artigos',
         backToPortfolio: '← Voltar ao portfólio',
         backToBlog: '← Voltar ao blog',
         minRead: 'min de leitura',
@@ -72,7 +75,8 @@ export class TranslationService {
         bio: 'A developer passionate about technology and motivated from an early age to create and develop solutions. Always seeking to improve my knowledge in the Full Stack area through courses and personal projects. Looking to deepen my knowledge in this universe, always aiming to deliver the best experience for the user.',
         location: 'Rio de Janeiro/RJ - Brazil',
         maritalStatus: 'Single',
-        age: '27 years old',
+        age: 27,
+        ageLabel: 'years old',
         contact: 'Contact',
         downloadCV: 'Download Resume'
       },
@@ -84,10 +88,12 @@ export class TranslationService {
         skills: 'Skills',
         extracurricular: 'Extracurricular Activities',
         contact: 'Get in Touch',
-        blog: 'Blog'
+        blog: 'Blog',
+        latestPosts: 'Latest posts'
       },
       blog: {
         subtitle: 'Articles about technology, career, and software development.',
+        viewAll: 'View all articles',
         backToPortfolio: '← Back to portfolio',
         backToBlog: '← Back to blog',
         minRead: 'min read',

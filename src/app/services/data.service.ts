@@ -17,6 +17,7 @@ export class DataService {
       email: 'roberto.junior.gonzaga@gmail.com',
       phone: '(21) 97995-6274',
       github: 'https://github.com/Roberto-Rabelo',
+      linkedin: 'https://www.linkedin.com/in/roberto-rabelo/',
       portfolio: 'https://roberto-rabelo.github.io/siterobertorabelo/',
       bio: 'Imerso na tecnologia desde 2014, transformo desafios em software que funciona e gera impacto real. Com background sólido em desenvolvimento Full Stack e Arquitetura de Software, foco em automação de processos e sistemas escaláveis, sempre priorizando performance e a melhor experiência para o usuário final'
     },
@@ -29,6 +30,7 @@ export class DataService {
       email: 'roberto.junior.gonzaga@gmail.com',
       phone: '+55 (21) 97995-6274',
       github: 'https://github.com/Roberto-Rabelo',
+      linkedin: 'https://www.linkedin.com/in/roberto-rabelo/',
       portfolio: 'https://roberto-rabelo.github.io/siterobertorabelo/',
       bio: 'Immersed in technology since 2014, I transform challenges into software that works and generates real impact. With a solid background in Full Stack Development and Software Architecture, I focus on process automation and scalable systems, always prioritizing performance and the best experience for the end user.'
     }
@@ -192,6 +194,24 @@ export class DataService {
     pt: [
       {
         institution: 'COTI',
+        title: 'Desenvolvimento de Agentes de Inteligência Artificial com .NET',
+        period: '2026.2',
+        hours: '20 horas',
+        topics: [
+          'Arquitetura de agentes inteligentes',
+          'Azure OpenAI / OpenAI',
+          'Engenharia de Prompt',
+          'Orquestração de agentes',
+          'ASP.NET API REST',
+          'RabbitMQ',
+          'SQL Server / MongoDB',
+          'Docker / Azure',
+          'C# / .NET',
+          'GitHub'
+        ]
+      },
+      {
+        institution: 'COTI',
         title: 'Formação Arquiteto de Software com C# avançado',
         period: '07.2023',
         hours: '48 horas',
@@ -203,16 +223,27 @@ export class DataService {
         period: '05.2022',
         hours: '32 horas',
         topics: ['TypeScript OOP', 'Angular com Bootstrap', 'Material Design', 'SPA', 'RouterModule', 'ReactiveFormsModule', 'HttpClient', 'JWT', 'Dashboard', 'Deploy']
-      },
-      {
-        institution: 'SENAC',
-        title: 'Programador WEB',
-        period: '2020',
-        hours: '',
-        topics: ['Desenvolvimento WEB', 'HTML', 'CSS', 'JavaScript', 'Melhores práticas']
       }
     ],
     en: [
+      {
+        institution: 'COTI',
+        title: 'AI Agent Development with .NET',
+        period: '2026.2',
+        hours: '20 hours',
+        topics: [
+          'Intelligent agent architecture',
+          'Azure OpenAI / OpenAI',
+          'Prompt Engineering',
+          'Agent orchestration',
+          'ASP.NET REST API',
+          'RabbitMQ',
+          'SQL Server / MongoDB',
+          'Docker / Azure',
+          'C# / .NET',
+          'GitHub'
+        ]
+      },
       {
         institution: 'COTI',
         title: 'Advanced C# Software Architecture Training',
@@ -226,13 +257,6 @@ export class DataService {
         period: '05.2022',
         hours: '32 hours',
         topics: ['TypeScript OOP', 'Angular with Bootstrap', 'Material Design', 'SPA', 'routing', 'reactive forms', 'API consumption', 'JWT', 'dashboard creation', 'deployment']
-      },
-      {
-        institution: 'SENAC',
-        title: 'Web Programmer',
-        period: '2020',
-        hours: '',
-        topics: ['Web development', 'HTML', 'CSS', 'JavaScript', 'Best practices']
       }
     ]
   };

@@ -19,6 +19,7 @@ export class HeaderComponent implements OnInit, OnDestroy {
   isMenuOpen = false;
   isScrolled = false;
   isThemeMenuOpen = false;
+  isAboutMenuOpen = false;
   isBlogRoute = false;
 
   private destroy$ = new Subject<void>();
@@ -44,6 +45,9 @@ export class HeaderComponent implements OnInit, OnDestroy {
     const target = event.target as HTMLElement;
     if (!target.closest('.theme-selector')) {
       this.isThemeMenuOpen = false;
+    }
+    if (!target.closest('.about-menu')) {
+      this.isAboutMenuOpen = false;
     }
   }
 
@@ -150,6 +154,10 @@ export class HeaderComponent implements OnInit, OnDestroy {
 
   toggleThemeMenu() {
     this.isThemeMenuOpen = !this.isThemeMenuOpen;
+  }
+
+  toggleAboutMenu() {
+    this.isAboutMenuOpen = !this.isAboutMenuOpen;
   }
 
   getThemeIcon(theme: Theme): string {

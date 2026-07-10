@@ -7,6 +7,7 @@ export interface Profile {
   email: string;
   phone: string;
   github: string;
+  linkedin?: string;
   portfolio: string;
   bio: string;
 }

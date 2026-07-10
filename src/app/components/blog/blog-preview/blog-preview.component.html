@@ -1,0 +1,13 @@
+<section id="latest-posts" class="blog-preview" *ngIf="posts.length">
+  <div class="container">
+    <h2 class="section-title">{{ translationService.translate('sections.latestPosts') }}</h2>
+
+    <div class="blog-grid">
+      <app-blog-card *ngFor="let post of posts" [post]="post"></app-blog-card>
+    </div>
+
+    <div class="view-all">
+      <a routerLink="/blog" class="view-all-link">{{ translationService.translate('blog.viewAll') }}</a>
+    </div>
+  </div>
+</section>

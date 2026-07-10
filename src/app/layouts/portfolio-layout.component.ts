@@ -1,6 +1,6 @@
 import { Component } from '@angular/core';
 import { HeroComponent } from '../components/hero/hero.component';
-import { AboutComponent } from '../components/about/about.component';
+import { BlogPreviewComponent } from '../components/blog/blog-preview/blog-preview.component';
 import { ExperienceComponent } from '../components/experience/experience.component';
 import { EducationComponent } from '../components/education/education.component';
 import { ProjectsComponent } from '../components/projects/projects.component';
@@ -14,7 +14,7 @@ import { SeoService } from '../services/seo.service';
   standalone: true,
   imports: [
     HeroComponent,
-    AboutComponent,
+    BlogPreviewComponent,
     ExperienceComponent,
     EducationComponent,
     ProjectsComponent,
